@@ -6,25 +6,25 @@ cask "kirokit" do
     end
   end
 
-  version "0.9.2"
+  version "0.9.3"
 
   on_macos do
     on_arm do
-      sha256 "bf82808f5c8c19481f03eb9e7481f1c6e92e2cd095f8deaf35495a0aab45094d"
+      sha256 "3e56100f42b036e3dc3731f8ef4b40c3dace8096353de5c84f64c50842bc317c"
       url "https://github.com/mavogel/kirokit/releases/download/v#{version}/kirokit_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "ff78679aac61a40d9789cd59887831e1b739635bddaa165cef8f43904b4270ba"
+      sha256 "3ff83706f1e04214f3d8414eafab69cf56317dea81e2da09435f29a00669fd13"
       url "https://github.com/mavogel/kirokit/releases/download/v#{version}/kirokit_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f5b88979822c83fdb48fac7203a43bc8546bf7151bc66db20aa58359b79f0163"
+      sha256 "579425e46a9c5cd1bc7065b4d9b56f3aa050da4061b360e4c6dc4c2450d6dc34"
       url "https://github.com/mavogel/kirokit/releases/download/v#{version}/kirokit_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d5d4d0c03352509253b1b6f8f8a9a45a553f283bd3723fb02cabf8557b09a62f"
+      sha256 "ae4640bbe9364721a7da757f29cfd19b4fefac69522929eccd8c2bab71973585"
       url "https://github.com/mavogel/kirokit/releases/download/v#{version}/kirokit_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -39,5 +39,5 @@ cask "kirokit" do
 
   binary "kirokit"
 
-  # No zap stanza required
+  zap :not_required
 end
