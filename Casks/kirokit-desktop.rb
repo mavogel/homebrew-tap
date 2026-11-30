@@ -4,7 +4,7 @@ cask "kirokit-desktop" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/kirokit.app"]
   end
 
-  version "0.9.2"
+  version "0.9.3"
 
   on_macos do
     app "kirokit.app"
@@ -12,11 +12,11 @@ cask "kirokit-desktop" do
 
   on_macos do
     on_arm do
-      sha256 "1b34fece1b300c7c968258c65a0946573a0c0d30ea53bc9bf7e2f60ea74823e4"
+      sha256 "fc0062116a65a157432bba3b54111e138267d65fa076f8532bbf332ef07e3bf1"
       url "https://github.com/mavogel/kirokit/releases/download/v#{version}/kirokit-desktop_#{version}_darwin_arm64.dmg"
     end
     on_intel do
-      sha256 "94ce760efab3973878bd341798e0988b296eb5076ea9b7e2c240a603b3623d07"
+      sha256 "209f39192597a3bc6eaa4bb78f12fbed245e302c03a977253dc8d8e4e015fcd6"
       url "https://github.com/mavogel/kirokit/releases/download/v#{version}/kirokit-desktop_#{version}_darwin_amd64.dmg"
     end
   end
@@ -30,5 +30,5 @@ cask "kirokit-desktop" do
   end
   depends_on :macos
 
-  # No zap stanza required
+  zap :not_required
 end
